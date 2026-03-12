@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --font-inter: var(--font-inter);
+  --color-green-100: var(--green-100);
+}
+
+:root {
+  --background: #fff;
+  --green-100: #aacc4b;
+}
+
+.dark {
+  --background: #000;
+}
+
+@layer base {
+  body {
+    @apply bg-background font-inter;
+  }
+}
