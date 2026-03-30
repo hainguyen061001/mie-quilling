@@ -6,7 +6,11 @@ type Props = {
 };
 
 const WrapperContainer = ({ children, className }: Props) => {
-  return <div className={cn("max-w-7xl mx-auto", className)}>{children}</div>;
+  return (
+    <div className={cn("max-w-7xl mx-auto overflow-hidden", className)}>
+      {children}
+    </div>
+  );
 };
 
 export default WrapperContainer;
