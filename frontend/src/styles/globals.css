@@ -3,14 +3,16 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --color-background: var(--background);
   --font-inter: var(--font-inter);
+  --color-background: var(--background);
   --color-green-100: var(--green-100);
+  --color-gray-10: var(--gray-10);
 }
 
 :root {
   --background: #fff;
   --green-100: #aacc4b;
+  --gray-10: #ebedf0;
 }
 
 .dark {

@@ -2,7 +2,6 @@ import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/providers/theme-provider";
 import { ATTRIBUTE_THEME, THEMES } from "@/constants/app";
 import "@/styles/globals.css";
-import MainLayout from "@/layouts/MainLayout";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -28,7 +27,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <MainLayout>{children}</MainLayout>
+          {children}
         </ThemeProvider>
       </body>
     </html>
